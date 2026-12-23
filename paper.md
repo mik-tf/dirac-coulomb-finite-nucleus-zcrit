@@ -26,7 +26,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Dirac equation, critical charge, finite nucleus, Prüfer angle, comparison theorem, interval arithmetic.
 
-*Version 1.0, 2026-12-23. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-23. DOI: [10.5281/zenodo.25571369](https://doi.org/10.5281/zenodo.25571369). CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -596,7 +596,7 @@ For compactly supported charge laws, the Prüfer angle at the edge of the lower 
 
 # Code and data {#sec.code .unnumbered}
 
-The code and data are archived at https://github.com/mik-tf/dirac-coulomb-finite-nucleus-zcrit; the archived DOI is added in version 1.0.1. The repository contains:
+The code and data are archived at https://github.com/mik-tf/dirac-coulomb-finite-nucleus-zcrit (DOI: 10.5281/zenodo.25571369). The repository contains:
 
 - `code/cert_wp18_dirac.c`: the certifying program; `code/run_cert.sh`: build, audit and run;
 - `results/cert_O0.txt`, `results/cert_O2.txt`: its output at the two optimisation levels; `results/binary_audit.txt`; `results/SHA256SUMS`; `code/build_record.txt`: the record that the two builds agree;

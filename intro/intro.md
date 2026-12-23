@@ -24,7 +24,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Dirac equation; critical charge; superheavy nuclei; finite nuclear size; charge distribution; certified computation.
 
-*Version 1.0, 2026-12-23. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-23. DOI: [10.5281/zenodo.25571369](https://doi.org/10.5281/zenodo.25571369). This text is licensed under CC BY 4.0.*
 
 # The question {#sec.question}
 
