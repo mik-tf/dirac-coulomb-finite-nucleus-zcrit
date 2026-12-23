@@ -1,0 +1,31 @@
+{
+  "title": "The critical charge of the Dirac equation with a finite nucleus: comparison theorems and a certified table",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/dirac-coulomb-finite-nucleus-zcrit",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "For a nucleus with a spherical, compactly supported charge law, the critical coupling of the 1s Dirac state is characterised as the unique root of a matching condition and as the threshold at which the lowest eigenvalue leaves the gap. Comparison theorems, a two-sided shell bound and fixed root-mean-square radius results are proved, the latter in two regimes. The critical charges of the uniform shell and ball at ten radii from 0.5 to 20 fm are enclosed in intervals of width 10^-40 by a program that uses only integer arithmetic.",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Dirac equation",
+    "critical charge",
+    "finite nucleus",
+    "Prüfer angle",
+    "comparison theorem",
+    "interval arithmetic"
+  ],
+  "language": "eng"
+}

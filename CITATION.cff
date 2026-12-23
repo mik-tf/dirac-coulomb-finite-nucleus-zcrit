@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The critical charge of the Dirac equation with a finite nucleus: comparison theorems and a certified table"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: "Independent researcher"
+date-released: 2026-12-23
+version: "1.0"
+repository-code: https://github.com/mik-tf/dirac-coulomb-finite-nucleus-zcrit
+license: CC-BY-4.0
+keywords:
+  - Dirac equation
+  - critical charge
+  - finite nucleus
+  - Prüfer angle
+  - comparison theorem
+  - interval arithmetic

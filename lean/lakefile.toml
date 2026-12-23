@@ -1,0 +1,5 @@
+name = "DiracZcrit"
+defaultTargets = ["DiracZcrit"]
+
+[[lean_lib]]
+name = "DiracZcrit"

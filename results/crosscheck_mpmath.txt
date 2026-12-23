@@ -1,0 +1,23 @@
+crosscheck_mpmath: matching function at the ends of each certified a_c interval (80 digits)
+R_rms = 0.5 fm, shell: sign change yes, Z_crit = a_c/alpha consistent
+R_rms = 0.5 fm, ball: sign change yes, Z_crit = a_c/alpha consistent
+R_rms = 1.0 fm, shell: sign change yes, Z_crit = a_c/alpha consistent
+R_rms = 1.0 fm, ball: sign change yes, Z_crit = a_c/alpha consistent
+R_rms = 2.0 fm, shell: sign change yes, Z_crit = a_c/alpha consistent
+R_rms = 2.0 fm, ball: sign change yes, Z_crit = a_c/alpha consistent
+R_rms = 4.0 fm, shell: sign change yes, Z_crit = a_c/alpha consistent
+R_rms = 4.0 fm, ball: sign change yes, Z_crit = a_c/alpha consistent
+R_rms = 7.0 fm, shell: sign change yes, Z_crit = a_c/alpha consistent
+R_rms = 7.0 fm, ball: sign change yes, Z_crit = a_c/alpha consistent
+R_rms = 8.5 fm, shell: sign change yes, Z_crit = a_c/alpha consistent
+R_rms = 8.5 fm, ball: sign change yes, Z_crit = a_c/alpha consistent
+R_rms = 10.0 fm, shell: sign change yes, Z_crit = a_c/alpha consistent
+R_rms = 10.0 fm, ball: sign change yes, Z_crit = a_c/alpha consistent
+R_rms = 12.0 fm, shell: sign change yes, Z_crit = a_c/alpha consistent
+R_rms = 12.0 fm, ball: sign change yes, Z_crit = a_c/alpha consistent
+R_rms = 15.0 fm, shell: sign change yes, Z_crit = a_c/alpha consistent
+R_rms = 15.0 fm, ball: sign change yes, Z_crit = a_c/alpha consistent
+R_rms = 20.0 fm, shell: sign change yes, Z_crit = a_c/alpha consistent
+R_rms = 20.0 fm, ball: sign change yes, Z_crit = a_c/alpha consistent
+20 cases checked, 0 failed
+ALL CROSSCHECKS PASSED

@@ -1,0 +1,8 @@
+R=0.001 shell a=1.097642  max(mix-shell)=-4.192e-09 at s1/R=0.999 s2/R=1.001 p=0.4998; min diff -0.059; positives 0/143
+R=0.02 shell a=1.248545  max(mix-shell)=-1.969e-08 at s1/R=0.999 s2/R=1.001 p=0.4998; min diff -0.181; positives 0/143
+R=0.1 shell a=1.497597  max(mix-shell)=-6.640e-08 at s1/R=0.999 s2/R=1.001 p=0.4998; min diff -0.399; positives 0/143
+R=0.3 shell a=1.912622  max(mix-shell)=-2.121e-07 at s1/R=0.999 s2/R=1.001 p=0.4998; min diff -0.779; positives 0/143
+R=1 shell a=3.147943  max(mix-shell)=-1.069e-06 at s1/R=0.999 s2/R=1.001 p=0.4998; min diff -1.953; positives 0/143
+R=3 shell a=6.766760  max(mix-shell)=-5.395e-06 at s1/R=0.999 s2/R=1.001 p=0.4998; min diff -5.463; positives 0/130
+R=10 shell a=20.347353  max(mix-shell)=-2.563e-05 at s1/R=0.999 s2/R=1.001 p=0.4998; min diff -18.664; positives 0/104
+total mixtures 949, above the shell 0
